@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Stylebook"
+  short_description: "Personal development profile with UI and safe initialization workflows."
+  default_prompt: "Use $agent-stylebook to apply my profile to this code, UI, or initialization task, follow project conventions, and verify the outcome."
+
+policy:
+  allow_implicit_invocation: true
